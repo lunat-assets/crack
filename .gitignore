@@ -1,0 +1,8 @@
+# 로컬 도구·가이드는 공개 레포에 올리지 않고 이미지 에셋만 업로드
+*.bat
+*.py
+*.md
+*.txt
+__pycache__/
+.DS_Store
+Thumbs.db
